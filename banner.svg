@@ -24,5 +24,18 @@
   <text x="44" y="112" class="s" font-size="58" font-weight="600" fill="#e6e4ec" letter-spacing="-2">cikle<tspan fill="#dcdae6">.</tspan></text>
   <text x="48" y="148" class="s" font-size="16" fill="#6e6b7c">Small products, end to end. Idea, design, code, launch.</text>
 
+  <!-- sleeping cat, line art of /ᐠ - ˕ -マ ᶻ z -->
+  <g fill="none" stroke="#e6e4ec" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M622 142 L642 66 L676 94 Q706 86 736 94 L770 66 L790 142"/>
+    <path d="M658 116 Q669 124 680 116"/>
+    <path d="M732 116 Q743 124 754 116"/>
+    <path d="M700 128 L706 134 L712 128"/>
+  </g>
+  <g class="m" fill="#c9c7d6">
+    <text x="800" y="84" font-size="18">z</text>
+    <text x="816" y="62" font-size="26">z</text>
+    <text x="838" y="38" font-size="34" fill-opacity="0.7">z</text>
+  </g>
+
   <text x="852" y="168" class="m" font-size="13" fill="#6e6b7c" text-anchor="end">cikle › building…<tspan fill="#dcdae6" class="blink">▋</tspan></text>
 </svg>
