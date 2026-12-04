@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="154" viewBox="0 0 900 154" role="img" aria-label="lohnify: Works out your Swiss net salary from your gross pay, with social security, pension fund and cantonal tax deductions. Built with Flutter / Dart.">
+  <rect width="900" height="154" fill="#121116"/>
+  <rect x="0.5" y="0.5" width="899" height="153" fill="none" stroke="#dcdae6" stroke-opacity="0.18"/>
+  <text x="32" y="44" font-family="'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6e4ec">lohnify</text>
+  <text x="32" y="76" font-family="'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9c7d6">Works out your Swiss net salary from your gross pay, with social security,</text>
+  <text x="32" y="98" font-family="'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9c7d6">pension fund and cantonal tax deductions.</text>
+  <text x="32" y="132" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#6e6b7c">Flutter / Dart</text>
+</svg>

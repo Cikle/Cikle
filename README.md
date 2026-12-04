@@ -2,27 +2,22 @@
 
 <p align="right"><sub>/ᐠ - ˕ -マ&nbsp;&nbsp;&nbsp;ᶻ 𝗓 𐰁</sub></p>
 
-<p>
-  <a href="https://cikle.me"><img src="https://img.shields.io/badge/cikle.me-121116?style=flat-square&logo=safari&logoColor=e6e4ec" alt="cikle.me"/></a>
-  <a href="mailto:hello@cikle.me"><img src="https://img.shields.io/badge/hello@cikle.me-121116?style=flat-square&logo=protonmail&logoColor=e6e4ec" alt="hello@cikle.me"/></a>
-</p>
+I build tools that use AI, and I build the tests that show when the AI gets it wrong.
 
-#### Projects
+### How I build
 
-<a href="https://github.com/Cikle/storify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Cikle&repo=storify&bg_color=00000000&hide_border=true&title_color=e6e4ec&text_color=6e6b7c&icon_color=c9c7d6" alt="storify" width="49%"/></a>
-<a href="https://github.com/Cikle/lohnify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Cikle&repo=lohnify&bg_color=00000000&hide_border=true&title_color=e6e4ec&text_color=6e6b7c&icon_color=c9c7d6" alt="lohnify" width="49%"/></a>
-<a href="https://github.com/Cikle/bybit-dca-trading-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Cikle&repo=bybit-dca-trading-bot&bg_color=00000000&hide_border=true&title_color=e6e4ec&text_color=6e6b7c&icon_color=c9c7d6" alt="bybit-dca-trading-bot" width="49%"/></a>
-<a href="https://github.com/Cikle/options-wheel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Cikle&repo=options-wheel&bg_color=00000000&hide_border=true&title_color=e6e4ec&text_color=6e6b7c&icon_color=c9c7d6" alt="options-wheel" width="49%"/></a>
+Most of my code is written by a team of AI agents that I designed and run on my own server. I decide what gets built; the agents plan, build, review each other's work and test it, and nothing ships until a check that the author did not write has passed. I ship a small first version early and write down what it can not do yet. The setup itself stays private, but I am happy to walk through it in a call.
 
-#### Stack
+### Projects
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1c1b21?style=flat-square&logo=typescript&logoColor=e6e4ec)
-![React](https://img.shields.io/badge/React-1c1b21?style=flat-square&logo=react&logoColor=e6e4ec)
-![Vite](https://img.shields.io/badge/Vite-1c1b21?style=flat-square&logo=vite&logoColor=e6e4ec)
-![Flutter](https://img.shields.io/badge/Flutter-1c1b21?style=flat-square&logo=flutter&logoColor=e6e4ec)
-![PHP](https://img.shields.io/badge/PHP-1c1b21?style=flat-square&logo=php&logoColor=e6e4ec)
-![Python](https://img.shields.io/badge/Python-1c1b21?style=flat-square&logo=python&logoColor=e6e4ec)
-![MySQL](https://img.shields.io/badge/MySQL-1c1b21?style=flat-square&logo=mysql&logoColor=e6e4ec)
-![Supabase](https://img.shields.io/badge/Supabase-1c1b21?style=flat-square&logo=supabase&logoColor=e6e4ec)
-![Arch Linux](https://img.shields.io/badge/Arch-1c1b21?style=flat-square&logo=archlinux&logoColor=e6e4ec)
-![Figma](https://img.shields.io/badge/Figma-1c1b21?style=flat-square&logo=figma&logoColor=e6e4ec)
+<a href="https://github.com/Cikle/verdict"><img src="cards/verdict.svg" alt="Verdict (in development): lock a trading rule before you test it. Verdict runs it against 1,000 random rules and saves the result on a blockchain, so nobody can change it later." width="100%"/></a>
+<a href="https://github.com/Cikle/storify"><img src="cards/storify.svg" alt="storify: inventory app for small shops with barcode scanning, offline use, low-stock warnings and CSV or PDF export. Flutter." width="100%"/></a>
+<a href="https://github.com/Cikle/lohnify"><img src="cards/lohnify.svg" alt="lohnify: works out your Swiss net salary from your gross pay, with social security, pension fund and cantonal tax deductions. Flutter." width="100%"/></a>
+
+### Stack
+
+<img src="stack.svg" alt="Stack. Languages: TypeScript, Python, Solidity, Dart, PHP, SQL. AI: Claude API, Claude Code, MCP, agent pipelines. Web and apps: React, Vite, Flutter, Cloudflare, Supabase, MySQL. Tools: Foundry, GitHub Actions, Arch Linux, Figma." width="100%"/>
+
+### Elsewhere
+
+[cikle.me](https://cikle.me) / [hello@cikle.me](mailto:hello@cikle.me)
