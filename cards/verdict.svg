@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="154" viewBox="0 0 900 154" role="img" aria-label="Verdict (in development): Lock a trading rule before you test it. Verdict runs it against 1,000 random rules and saves the result on a blockchain, so nobody can change it later. Built with TypeScript / Solidity / Hedera / Uniswap v4.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="154" viewBox="0 0 900 154" role="img" aria-label="Verdict (in development): lock a trading rule before you test it. Verdict runs it against 1,000 random look-alike rules and saves the result on a blockchain, so nobody can change it later.">
   <rect width="900" height="154" fill="#121116"/>
   <rect x="0.5" y="0.5" width="899" height="153" fill="none" stroke="#dcdae6" stroke-opacity="0.18"/>
   <text x="32" y="44" font-family="'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6e4ec">Verdict</text>
   <text x="868" y="42" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#c9c7d6" text-anchor="end">in development</text>
-  <text x="32" y="76" font-family="'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9c7d6">Lock a trading rule before you test it. Verdict runs it against 1,000 random rules</text>
+  <text x="32" y="76" font-family="'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9c7d6">Lock a trading rule before you test it. Verdict runs it against 1,000 look-alike rules</text>
   <text x="32" y="98" font-family="'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9c7d6">and saves the result on a blockchain, so nobody can change it later.</text>
   <text x="32" y="132" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#6e6b7c">TypeScript / Solidity / Hedera / Uniswap v4</text>
 </svg>

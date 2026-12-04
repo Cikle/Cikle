@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="154" viewBox="0 0 900 154" role="img" aria-label="storify: Inventory app for small shops: scan a barcode to add or find an item, keep working offline, get a warning when stock runs low, export to CSV or PDF. Built with Flutter / Dart.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="154" viewBox="0 0 900 154" role="img" aria-label="storify: inventory app for small shops with barcode scanning, offline use, low-stock warnings and CSV or PDF export. Flutter.">
   <rect width="900" height="154" fill="#121116"/>
   <rect x="0.5" y="0.5" width="899" height="153" fill="none" stroke="#dcdae6" stroke-opacity="0.18"/>
   <text x="32" y="44" font-family="'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6e4ec">storify</text>

@@ -6,11 +6,11 @@ I build tools that use AI, and I build the tests that show when the AI gets it w
 
 ### How I build
 
-Most of my code is written by a team of AI agents that I designed and run on my own server. I decide what gets built; the agents plan, build, review each other's work and test it, and nothing ships until a check that the author did not write has passed. I ship a small first version early and write down what it can not do yet. The setup itself stays private, but I am happy to walk through it in a call.
+Most of my code is written by a team of AI agents that I designed and run on my own server. I decide what gets built; the agents plan, build, review each other's work and test it, and nothing ships until a check that the author did not write has passed. I ship a small first version early and write down what it cannot do yet. The setup itself stays private, but I am happy to walk through it in a call.
 
 ### Projects
 
-<a href="https://github.com/Cikle/verdict"><img src="cards/verdict.svg" alt="Verdict (in development): lock a trading rule before you test it. Verdict runs it against 1,000 random rules and saves the result on a blockchain, so nobody can change it later." width="100%"/></a>
+<a href="https://github.com/Cikle/verdict"><img src="cards/verdict.svg" alt="Verdict (in development): lock a trading rule before you test it. Verdict runs it against 1,000 random look-alike rules and saves the result on a blockchain, so nobody can change it later." width="100%"/></a>
 <a href="https://github.com/Cikle/storify"><img src="cards/storify.svg" alt="storify: inventory app for small shops with barcode scanning, offline use, low-stock warnings and CSV or PDF export. Flutter." width="100%"/></a>
 <a href="https://github.com/Cikle/lohnify"><img src="cards/lohnify.svg" alt="lohnify: works out your Swiss net salary from your gross pay, with social security, pension fund and cantonal tax deductions. Flutter." width="100%"/></a>
 
