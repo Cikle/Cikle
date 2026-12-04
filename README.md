@@ -1,7 +1,5 @@
 <img src="banner.svg" alt="cikle. — small products, end to end" width="100%"/>
 
-<p align="right"><sub>/ᐠ - ˕ -マ&nbsp;&nbsp;&nbsp;ᶻ 𝗓 𐰁</sub></p>
-
 I build tools that use AI, and I build the tests that show when the AI gets it wrong.
 
 ### How I build
