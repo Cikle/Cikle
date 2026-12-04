@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="Stack. Languages: TypeScript, Python, Solidity, Dart, PHP, SQL. AI: Claude API, Claude Code, MCP, agent pipelines. Web and apps: React, Vite, Flutter, Cloudflare, Supabase, MySQL. Tools: Foundry, GitHub Actions, Arch Linux, Figma.">
+  <rect width="900" height="160" fill="#121116"/>
+  <rect x="0.5" y="0.5" width="899" height="159" fill="none" stroke="#dcdae6" stroke-opacity="0.18"/>
+  <text x="32" y="44" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#6e6b7c">languages</text>
+  <text x="180" y="44" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" fill="#e6e4ec" xml:space="preserve">TypeScript   Python   Solidity   Dart   PHP   SQL</text>
+  <text x="32" y="74" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#6e6b7c">ai</text>
+  <text x="180" y="74" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" fill="#e6e4ec" xml:space="preserve">Claude API   Claude Code   MCP   agent pipelines</text>
+  <text x="32" y="104" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#6e6b7c">web + apps</text>
+  <text x="180" y="104" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" fill="#e6e4ec" xml:space="preserve">React   Vite   Flutter   Cloudflare   Supabase   MySQL</text>
+  <text x="32" y="134" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#6e6b7c">tools</text>
+  <text x="180" y="134" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" fill="#e6e4ec" xml:space="preserve">Foundry   GitHub Actions   Arch Linux   Figma</text>
+</svg>
